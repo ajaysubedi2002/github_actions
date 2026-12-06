@@ -1,0 +1,31 @@
+
+name: Multiple Jobs Practice
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+
+  job-one:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: First Job
+        run: echo "This is Job One"
+
+      - name: Show Python Version
+        run: python3 --version
+
+  job-two:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Second Job
+        run: echo "This is Job Two"
+
+      - name: Show Node Version
+        run: node --version
