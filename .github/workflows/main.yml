@@ -1,5 +1,5 @@
 
-name: My First Workflow
+name: Checkout Practice
 
 on:
   push:
@@ -9,21 +9,15 @@ on:
   workflow_dispatch:
 
 jobs:
-  first-job:
+  checkout-job:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Welcome Message
-        run: echo "Hello GitHub Actions!"
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
-      - name: Show Current Directory
-        run: pwd
-
-      - name: List Repository Files
+      - name: Show Repository Files
         run: ls -la
 
-      - name: Show Current Date
-        run: date
-
-      - name: Show Python Version
-        run: python3 --version
+      - name: Read README
+        run: cat README.md
