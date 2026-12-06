@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: First Job
+      - name: Fi  rst Job
         run: echo "This is Job One"
 
       - name: Show Python Version
